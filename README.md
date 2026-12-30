@@ -4,9 +4,7 @@
 
 ## 浏览器访问
 
-启用 GitHub Pages 后，可以直接打开：
 
-https://rosairoausky-dot.github.io/AI-/
 
 人才地图页面：
 
